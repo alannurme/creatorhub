@@ -62,49 +62,50 @@ ShowLanguageDialog=no
 UsePreviousLanguage=no
 
 [Languages]
-; Vendor the translation so local and CI builds never depend on compiler languages.
-Name: "chinesesimplified"; MessagesFile: "languages\ChineseSimplified.isl"
+; English only: the installer always ships with the compiler's default English messages,
+; so local and CI builds never depend on extra language packs.
+Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [LangOptions]
-DialogFontName=Microsoft YaHei UI
-WelcomeFontName=Microsoft YaHei UI
+DialogFontName=Segoe UI
+WelcomeFontName=Segoe UI
 
 [CustomMessages]
-LaunchCreatorHub=立即启动 CreatorHub
-InstallingWebView2=正在配置 Microsoft WebView2 运行环境，请保持网络连接…
-WebView2StartFailed=WebView2 安装程序启动失败，请重新运行安装包。
-WebView2Required=需要安装 Microsoft WebView2 运行环境才能继续。请检查网络连接后重试，原有 CreatorHub 数据保持不变。
-UninstallKeepData=卸载将保留账号资料、配置、下载内容和备份。%n%n用户数据目录：%1%n%n卸载前请先退出 CreatorHub。如不再需要这些数据，可在卸载完成后自行备份并清理该目录。
-WelcomeSubtitleFresh=即将在您的电脑上安装 CreatorHub v{#AppVersion} 本地多平台内容工作台。%n%n• 支持自由选择程序安装目录（如 D 盘或其他位置）%n• 账号登录态、配置、数据库与下载内容独立保存在用户数据目录%n• %1%n%n点击“下一步”选择安装位置。
-WelcomeSubtitleUpgrade=检测到本机已安装 CreatorHub，即将升级或重新配置为 v{#AppVersion}。%n%n• 当前已安装位置：%1%n• 可直接覆盖升级，也可在下一步更换到其他磁盘目录%n• 原有账号登录态、配置、下载素材与备份将完整保留%n• %2%n%n点击“下一步”确认或修改安装位置。
-WebView2StatusReady=运行环境检测：Microsoft WebView2 已就绪
-WebView2StatusMissing=运行环境检测：缺少 Microsoft WebView2，安装时将自动联网补齐
-SelectDirSubtitle=可保持默认位置，或点击“浏览”选择其他磁盘目录（如 D:\CreatorHub）。
-ResetDefaultDir=恢复默认位置
-SwitchSecondaryDir=切换到 %1
-DiskSpaceSufficient=目标磁盘 (%1) 可用空间：%2  ·  空间充足
-DiskSpaceLow=目标磁盘 (%1) 可用空间：%2  ·  建议至少预留 600 MB 可用空间
-DiskSpaceUnknown=请选择本地可读写的固定磁盘目录
-DataIsolationHint=说明：此处仅存放程序运行文件。账号资料、配置与下载内容独立保存在 %1，更换安装目录或升级不会丢失数据。
-CleanOldDirOption=安装完成后自动清理原安装目录中的旧程序文件（不影响账号与用户数据）
-DriveRootConfirm=不能直接将程序散落安装在磁盘根目录。%n%n是否自动使用子目录：%n%1 ？
-ForeignDirConfirm=所选文件夹“%1”已包含其他文件。%n%n为避免程序文件混放并保障后续在线增量更新正常，建议安装到独立子目录：%n%2%n%n是否使用该子目录继续？
-DataDirConflict=所选安装目录与 CreatorHub 用户数据目录存在重叠或包含关系：%n%1%n%n为保护账号数据在升级与卸载时不被影响，请选择独立的程序安装目录（例如 D:\CreatorHub 或点击“恢复默认位置”）。
-DirNotWritable=当前用户对所选位置没有写入权限：%n%1%n%nCreatorHub 采用免管理员安装以支持平滑在线更新，请避免选择受系统保护的目录（如 C:\Program Files 或 C:\Windows），改选其他磁盘目录（如 D:\CreatorHub）或点击“恢复默认位置”。
-AppRunningPrompt=检测到 CreatorHub（启动中心或后台服务）正在运行。%n%n请先在 CreatorHub 启动中心点击“停止并退出”（或从任务栏右下角托盘图标退出），然后点击“重试”继续。
-ReadySectionMode=安装方式：
-ReadyModeFresh=全新安装
-ReadyModeUpgrade=原位覆盖升级（保留账号与用户数据）
-ReadyModeRelocate=更换目录安装（原位置：%1）
-ReadyCleanOldYes=完成后自动清理原目录中的旧程序文件
-ReadyCleanOldNo=保留原目录文件不作改动
-ReadySectionAppDir=程序安装位置：
-ReadySectionDataDir=用户数据位置（独立保留）：
-ReadySectionRuntime=运行环境状态：
-ReadySectionShortcuts=快捷方式：
-ReadyShortcutStartMenu=开始菜单快捷方式（CreatorHub）
-ReadyShortcutDesktop=桌面快捷方式
-FinishedSummary=CreatorHub v{#AppVersion} 已安装完成。%n%n程序安装目录：%1%n用户数据目录：%2%n%n后续可在启动中心内直接检查并一键更新版本。点击“完成”退出安装向导。
+LaunchCreatorHub=Launch CreatorHub now
+InstallingWebView2=Setting up the Microsoft WebView2 runtime. Please keep your network connection active…
+WebView2StartFailed=The WebView2 installer could not be started. Please run the installer again.
+WebView2Required=The Microsoft WebView2 runtime is required to continue. Check your network connection and try again; your existing CreatorHub data stays untouched.
+UninstallKeepData=Uninstalling keeps your account profiles, configuration, downloads and backups.%n%nUser data directory: %1%n%nPlease exit CreatorHub before uninstalling. If you no longer need this data, you can back it up and delete that directory yourself afterwards.
+WelcomeSubtitleFresh=This will install CreatorHub v{#AppVersion}, a local-first multi-platform content workbench, on your computer.%n%n• Choose any program install directory (for example D: or another location)%n• Account sessions, configuration, database and downloads are stored separately in your user data directory%n• %1%n%nClick "Next" to choose the install location.
+WelcomeSubtitleUpgrade=An existing CreatorHub installation was detected. This will upgrade or reconfigure it to v{#AppVersion}.%n%n• Current install location: %1%n• Upgrade in place, or switch to another drive directory in the next step%n• Existing account sessions, configuration, downloaded media and backups are fully preserved%n• %2%n%nClick "Next" to confirm or change the install location.
+WebView2StatusReady=Runtime check: Microsoft WebView2 is ready
+WebView2StatusMissing=Runtime check: Microsoft WebView2 is missing and will be installed automatically over the network
+SelectDirSubtitle=Keep the default location, or click "Browse" to choose another drive directory (for example D:\CreatorHub).
+ResetDefaultDir=Restore default location
+SwitchSecondaryDir=Switch to %1
+DiskSpaceSufficient=Free space on target drive (%1): %2  ·  Space is sufficient
+DiskSpaceLow=Free space on target drive (%1): %2  ·  At least 600 MB is recommended
+DiskSpaceUnknown=Please choose a local, writable fixed drive directory
+DataIsolationHint=Note: only program files are stored here. Account profiles, configuration and downloads are kept separately in %1, so changing the install directory or upgrading never loses data.
+CleanOldDirOption=Automatically remove old program files from the previous install directory after setup (accounts and user data are untouched)
+DriveRootConfirm=CreatorHub cannot be installed directly into the root of a drive.%n%nUse a subdirectory automatically:%n%1 ?
+ForeignDirConfirm=The selected folder "%1" already contains other files.%n%nTo avoid mixing program files and to keep online delta updates working, installing into a dedicated subdirectory is recommended:%n%2%n%nContinue with this subdirectory?
+DataDirConflict=The selected install directory overlaps with the CreatorHub user data directory or contains it:%n%1%n%nTo protect account data during upgrades and uninstalls, choose a separate program install directory (for example D:\CreatorHub or click "Restore default location").
+DirNotWritable=The current user cannot write to the selected location:%n%1%n%nCreatorHub installs without administrator rights to support smooth online updates. Avoid system-protected directories (such as C:\Program Files or C:\Windows); choose another drive directory (such as D:\CreatorHub) or click "Restore default location".
+AppRunningPrompt=CreatorHub (launcher or background service) is still running.%n%nClick "Stop and exit" in the CreatorHub launcher (or exit from the tray icon in the notification area), then click "Retry" to continue.
+ReadySectionMode=Install mode:
+ReadyModeFresh=Fresh installation
+ReadyModeUpgrade=In-place upgrade (accounts and user data preserved)
+ReadyModeRelocate=Install to a new directory (previous location: %1)
+ReadyCleanOldYes=Old program files in the previous directory will be removed afterwards
+ReadyCleanOldNo=Files in the previous directory will be left untouched
+ReadySectionAppDir=Program install location:
+ReadySectionDataDir=User data location (kept separately):
+ReadySectionRuntime=Runtime status:
+ReadySectionShortcuts=Shortcuts:
+ReadyShortcutStartMenu=Start menu shortcut (CreatorHub)
+ReadyShortcutDesktop=Desktop shortcut
+FinishedSummary=CreatorHub v{#AppVersion} has been installed.%n%nProgram install directory: %1%nUser data directory: %2%n%nYou can check for and install updates from the launcher later. Click "Finish" to exit the setup wizard.
 
 [Files]
 Source: "..\build\windows\MicrosoftEdgeWebview2Setup.exe"; Flags: dontcopy
